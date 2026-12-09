@@ -3,8 +3,8 @@ module mail2receipt
 go 1.27
 
 require (
-	github.com/chromedp/cdproto v0.160.8
-	github.com/chromedp/chromedp v0.24.0
+	github.com/chromedp/cdproto v0.160.12
+	github.com/chromedp/chromedp v0.24.6
 	github.com/emersion/go-message v0.18.2
 	golang.org/x/net v0.63.0
 	golang.org/x/sys v0.50.0
